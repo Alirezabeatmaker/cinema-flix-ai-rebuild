@@ -5,7 +5,14 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["Vazirmatn", "system-ui", "sans-serif"],
+        sans: [
+          "Vazirmatn",
+          "Vazirmatn FD",
+          "Segoe UI",
+          "Tahoma",
+          "system-ui",
+          "sans-serif",
+        ],
       },
       colors: {
         surface: {

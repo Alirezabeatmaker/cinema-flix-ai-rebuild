@@ -6,9 +6,20 @@
   html {
     @apply antialiased;
   }
-  body {
+  body,
+  input,
+  button,
+  textarea,
+  select {
     @apply bg-surface-light text-ink-light font-sans dark:bg-surface-dark dark:text-ink-dark;
     min-height: 100vh;
+  }
+  input,
+  button,
+  textarea,
+  select {
+    font-family: inherit;
+    min-height: 0;
   }
   ::selection {
     @apply bg-brand-500/30;
